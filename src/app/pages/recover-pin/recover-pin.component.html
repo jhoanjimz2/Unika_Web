@@ -1,0 +1,68 @@
+<section class="register login">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-12">
+        <div class="block-text center">
+          <h3 class="heading">Recover your PIN</h3>
+        </div>
+      </div>
+      <div class="col-md-12">
+        <div class="flat-tabs">
+          <div class="content-tab">
+            <div class="content-inner">
+              <form #recoverPinForm="ngForm" (ngSubmit)="recoverPin(recoverPinForm)">
+                <div class="form-group">
+                  <label for="phone">Mobile Phone</label>
+                  <div class="tw-gap-4">
+                    <div class="prefix-selector">
+                      <img [src]="currentFlag" alt="flag" />
+                      <select
+                        class="form-control"
+                        id="prefixFormControl"
+                        name="countryCode"
+                        [(ngModel)]="recoverPinData.countryCode"
+                      >
+                        <option>+55 BR</option>
+                        <option>+57 CO</option>
+                        <option>+34 ES</option>
+                        <option>+33 FR</option>
+                        <option>+39 IT</option>
+                        <option>+351 PT</option>
+                        <option>+40 RO</option>
+                      </select>
+                    </div>
+                    <input
+                      required
+                      type="number"
+                      class="form-control"
+                      id="phone"
+                      placeholder="Your phone number"
+                      name="phone"
+                      [(ngModel)]="recoverPinData.phone"
+                      />
+                  </div>
+                </div>
+                <!-- <div class="form-group s1">
+                  <label>PIN</label>
+                  <input
+                    required
+                    type="password"
+                    class="form-control"
+                    placeholder="Please enter your PIN."
+                    name="pin"
+                    [(ngModel)]="recoverPinData.pin"
+                  />
+                </div> -->
+                <button
+                  type="submit"
+                  class="btn-action"
+                  [disabled]="recoverPinForm.invalid"
+                >Send SMS</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

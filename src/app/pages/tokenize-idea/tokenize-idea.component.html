@@ -1,0 +1,74 @@
+<div class="body header-fixed">
+  <app-header></app-header>
+
+  <section class="tokenize-page">
+    <app-banner
+      [title]="'Tokenize your'"
+      [capitalizedTitle]="'Idea'"
+      [subtitle]="'Titolo va qui, scrivi, scrivi qualcosa'"
+      [description]="'Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea'"
+    >
+      <div class="right">
+        <img src="assets/images/layout/tokenize-idea-img.png" class="banner__img" alt="" />
+      </div>
+    </app-banner>
+    <div class="text-block">
+      <div class="row">
+        <app-text-block [title]="'Full Service'" btnText="Get started" [bgColor]="true">
+          <div class="box-container">
+            <div class="box">
+              <img src="assets/images/icon/marketing-icon.png" alt="" />
+              <h6 class="title">Marketing</h6>
+              <p>
+                Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna
+              </p>
+            </div>
+            <div class="box">
+              <img src="assets/images/icon/graphic-icon.png" alt="" />
+              <h6 class="title">Grafica</h6>
+              <p>
+                Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna
+              </p>
+            </div>
+            <div class="box">
+              <img src="assets/images/icon/legal-icon.png" alt="" />
+              <h6 class="title">Legal</h6>
+              <p>
+                Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna
+              </p>
+            </div>
+            <div class="box">
+              <img src="assets/images/icon/fiscal-icon.png" alt="" />
+              <h6 class="title">Fiscal</h6>
+              <p>
+                Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna
+              </p>
+            </div>
+            <div class="box">
+              <img src="assets/images/icon/tech-dev-icon.png" alt="" />
+              <h6 class="title">Tech e development</h6>
+              <p>
+                Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna
+              </p>
+            </div>
+            <div class="box">
+              <img src="assets/images/icon/social-media-icon.png" alt="" />
+              <h6 class="title">Social media</h6>
+              <p>
+                Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna
+              </p>
+            </div>
+          </div>
+        </app-text-block>
+      </div>
+    </div>
+    <app-get-started
+      [title]="'4 easy steps to getting started'"
+      [showImages]="true"
+    ></app-get-started>
+    <app-reviews [bgColor]="true"></app-reviews>
+    <app-successful-tokenizations [title]="'We have helped +50 businesses'"></app-successful-tokenizations>
+  </section>
+
+  <app-footer></app-footer>
+</div>

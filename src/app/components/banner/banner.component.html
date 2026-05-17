@@ -1,0 +1,12 @@
+<div class="tbanner">
+  <div class="content">
+    <div class="left">
+      <h6 class="title">{{ title }}</h6>
+      <h4 class="title target" *ngIf="capitalizedTitle">{{ capitalizedTitle }}</h4>
+      <span class="title">{{ subtitle }}</span>
+      <p class="fs-20 desc">{{ description }}</p>
+      <a href="/tokenize-idea" class="btn-action">{{ btnText }}</a>
+    </div>
+    <ng-content></ng-content>
+  </div>
+</div>

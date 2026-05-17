@@ -1,0 +1,48 @@
+.header {
+  padding-block: 0.5rem;
+  height: calc(50px + 1rem);
+
+  .container-fluid {
+    padding: 0;
+
+    .row {
+      padding: 0;
+
+      .col-12 {
+        padding: 0;
+      }
+    }
+
+    .header__body {
+      padding-inline: 6rem;
+    }
+  }
+}
+
+.menu-primary-menu > li > a {
+  overflow-wrap: normal;
+}
+
+@media (min-width: 1024px) and (max-width: 1280px) {
+  .header__body {
+    padding-inline: 4rem !important;
+
+    .header__left {
+      img {
+        width: 8.5rem;
+      }
+
+      .menu {
+        margin-left: 2rem;
+      }
+
+      li {
+        padding: .5rem 1rem;
+
+        a {
+          font-size: 1rem;
+        }
+      }
+    }
+  }
+}

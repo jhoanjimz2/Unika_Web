@@ -1,0 +1,46 @@
+<section [class]="!showImages ? 'work' : 'work tw-bg-[#FBFBFE] tw-pt-[2rem]'" >
+  <div class="container">
+    <div class="row">
+      <ng-content></ng-content>
+    </div>
+    <div class="img-list col-md-12" *ngIf="showImages">
+      <div class="list-img" *ngIf="headerImages.length">
+        <div *ngFor="let img of headerImages" class="img-wrapper">
+          <img [src]="img.src" alt="" [class]="img.class" />
+        </div>
+      </div>
+    </div>
+    <div class="row">
+      <div class="col-md-12">
+        <div class="block-text center">
+          <h3 class="heading" *ngIf="title">{{ title }}</h3>
+          <p class="fs-20 desc" *ngIf="description">{{ description }}</p>
+        </div>
+
+        <div class="work__main tw-flex tw-justify-center" *ngIf="!hideSteps">
+          <div class="work-box" *ngFor="let step of steps; let last = last">
+            <div class="image">
+              <img [src]="step.icon" alt="" />
+            </div>
+
+            <div class="content">
+              <a href="#" class="title">{{ step.title }}</a>
+              <p class="text">{{ step.description }}</p>
+            </div>
+
+            <img 
+              *ngIf="!last" 
+              class="line" 
+              src="assets/images/icon/connect-line.png"
+              alt=""
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="tw-flex tw-items-center tw-gap-[2.625rem]" *ngIf="displayButtons">
+      <a href="#" class="btn-action tw-mt-[3.25rem]"><span>{{ btnText }}</span></a>
+      <a href="#" *ngIf="secondBuuton" class="btn-secondary tw-mt-[3.25rem]"><span>Bottone</span></a>
+    </div>
+  </div>
+</section>

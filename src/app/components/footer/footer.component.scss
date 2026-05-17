@@ -1,0 +1,325 @@
+.svg-container {
+  width: 4.75rem;
+  aspect-ratio: 1 / 1;
+  position: relative;
+}
+
+@media (min-width: 1024px) and (max-width: 1280px) {
+  .section-sale {
+    padding-inline: 2rem;
+    padding-block: 1.5rem;
+
+    .svg-container {
+      width: 3rem;
+    }
+
+    .block-text {
+      .heading {
+        font-size: 1rem;
+        margin-bottom: .5rem;
+      }
+
+      .desc {
+        font-size: .7rem;
+      }
+    }
+
+  }
+  
+  a {
+    padding: 6px 1.5rem !important;
+    margin-top: 6px !important;
+  }
+
+  .row {
+    flex-wrap: nowrap;
+    padding-inline: 2rem;
+  }
+
+  .col-md-6 {
+    max-width: 33%;
+
+    .info {
+      padding-block: 2rem;
+      padding-right: 3rem;
+
+      .logo {
+        padding: 0 !important;
+        margin-bottom: .75rem;
+        
+        img {
+          width: 8rem;
+        }
+      }
+
+      h6 {
+        font-size: 1rem;
+      }
+
+      .list {
+        margin-top: .75rem;
+
+        li {
+          font-size: .8rem;
+          margin-bottom: .75rem;
+        }
+      }
+    }
+
+    .widget {
+      padding-top: 1.25rem;
+
+      .widget-link {
+        padding-left: 0;
+
+        &.s2 {
+          padding-left: 2rem;
+        }
+
+        h6 {
+          font-size: 1rem;
+          margin-bottom: 0;
+        }
+
+        li {
+          margin-bottom: 4px;
+          a {
+            font-size: .75rem;
+            padding: 0 !important;
+          }
+        }
+      }
+    }
+  }
+
+  .col-md-12 {
+    max-width: 33%;
+    
+    .footer-contact {
+      padding: 3rem 0 !important;
+      padding-bottom: 0 !important;
+
+      h5 {
+        font-size: 1.5rem;
+        margin-bottom: .75rem;
+      }
+      
+      p {
+        font-size: .75rem;
+      }
+
+      form {
+        margin-top: 1.5rem;
+
+        input {
+          padding: .5rem 1rem;
+        }
+
+        button {
+          padding-inline: 1.1rem;
+          padding-block: 5px;
+        }
+      }
+
+      .list-social {
+        margin-top: 0;
+
+        li {
+          margin-right: 1rem;
+
+          a {
+            width: 1.25rem;
+            padding-inline: 1rem !important;
+          }
+        }
+      }
+    }
+  }
+
+  .container-fluid {
+    padding-inline: 2rem;
+  }
+  
+  .footer__bottom {
+    padding-block: 0 !important;
+    // padding-inline: 2rem !important;
+  }
+  
+  .list-policy {
+    a {
+      font-size: .75rem !important;
+      margin-top: 0;
+    }
+  }
+}
+
+@media (min-width: 1280px) and (max-width: 1400px) {
+  .section-sale {
+    padding-block: 1.5rem;
+
+    .svg-container {
+      width: 3.5rem;
+    }
+
+    .block-text {
+      .heading {
+        font-size: 1.25rem;
+        margin-bottom: .5rem;
+      }
+
+      .desc {
+        font-size: .85rem;
+      }
+    }
+  }
+
+  a {
+    padding: .5rem 1.25rem !important;
+    margin-top: 6px !important;
+  }
+
+  .row {
+    padding-inline: 10rem;
+  }
+
+  .col-md-6 {
+    max-width: 33%;
+
+    .info {
+      padding-block: 2rem;
+      padding-right: 3rem;
+
+      .logo {
+        padding: 0 !important;
+        margin-bottom: .75rem;
+        
+        img {
+          width: 8.5rem;
+        }
+      }
+
+      h6 {
+        font-size: .9rem;
+        white-space: nowrap;
+      }
+
+      .list {
+        margin-top: .75rem;
+
+        li {
+          font-size: .8rem;
+          margin-bottom: .75rem;
+        }
+      }
+    }
+
+    .widget {
+      padding-top: 1.25rem;
+
+      .widget-link {
+        padding-left: 0;
+
+        &.s2 {
+          padding-left: 2rem;
+        }
+
+        h6 {
+          font-size: 1rem;
+          margin-bottom: 0;
+        }
+
+        li {
+          margin-bottom: 4px;
+          a {
+            font-size: .75rem;
+            padding: 0 !important;
+          }
+        }
+      }
+    }
+  }
+
+  .col-md-12 {
+    max-width: 100%;
+    
+    .footer-contact {
+      padding: 3rem 2rem !important;
+      padding-bottom: 0 !important;
+
+      h5 {
+        font-size: 1.75rem;
+        margin-bottom: .75rem;
+      }
+      
+      p {
+        font-size: .9rem;
+      }
+
+      form {
+        margin-top: 1.5rem;
+
+        input {
+          padding: .5rem 1rem;
+        }
+
+        button {
+          padding-inline: 1.1rem;
+          padding-block: 5px;
+        }
+      }
+
+      .list-social {
+        margin-top: 0;
+
+        li {
+          margin-right: 1rem;
+
+          a {
+            width: 1.25rem;
+            padding-inline: 1rem !important;
+          }
+        }
+      }
+    }
+  }
+
+  .footer__bottom {
+    padding-block: 0 !important;
+    // padding-inline: 2rem !important;
+  }
+  
+  .list-policy {
+    a {
+      font-size: .8rem !important;
+      margin-top: 0;
+    }
+  }
+}
+
+@media (min-width: 1560px) and (max-width: 1820px) {
+  .section-sale {
+    padding-block: 1.5rem;
+
+    .svg-container {
+      width: 3.75rem;
+    }
+
+    .block-text {
+      .heading {
+        font-size: 1.25rem;
+        margin-bottom: .5rem;
+      }
+
+      .desc {
+        font-size: .85rem;
+      }
+    }
+  }
+
+  .list-policy {
+    a {
+      font-size: 1rem !important;
+      margin-top: 0;
+    }
+  }
+}

@@ -1,0 +1,243 @@
+.banner__content {
+  .title {
+    font-size: 3.75rem;
+    line-height: 4.75rem;
+  }
+}
+
+.banner__image {
+  margin-top: 1rem;
+}
+
+.imagen-logo {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: .5rem;
+}
+
+@media (min-width: 1024px) and (max-width: 1280px) {
+  .col-xl-6 {
+    max-width: 50%;
+  }
+
+  .row {
+    padding-inline: 2rem;
+  }
+
+  .row:has(.crypto__main) {
+    padding-inline: 2rem;
+  }
+
+  .banner__content {
+    .title {
+      font-size: 2rem;
+      line-height: normal;
+    }
+
+    .desc {
+      font-size: 1rem;
+    }
+
+    .btn-action {
+      margin-top: 1.5rem;
+      padding: .5rem 1.5rem;
+      font-size: 0.75rem;
+    }
+
+    .partner {
+      margin-top: 2rem;
+
+      .partner__list {
+        margin-top: 1.25rem;
+
+        a {
+          width: 3.25rem;
+          margin-right: 1.2rem;
+        }
+      }
+    }
+  }
+
+  .banner__image {
+    margin-top: 0rem;
+
+    img {
+      width: 25rem;
+    }
+  }
+
+  .crypto__main {
+    padding-top: .5rem;
+    padding-bottom: 1rem;
+
+    .menu-tab {
+      li {
+        h6 {
+          font-size: .75rem
+        }
+      }
+    }
+
+    .content-tab {
+      margin-top: 0.75rem;
+
+      .content-inner {
+        flex-wrap: nowrap;
+
+        .crypto-box {
+          padding: 0.9rem 0.5rem ;
+          margin-bottom: 1rem ;
+
+          .top {
+            img {
+              width: 1rem;
+            }
+
+            span {
+              font-size: 0.75rem;
+            }
+          }
+
+          h6 {
+            font-size:1.25rem;
+            white-space: normal;
+          }
+
+          .bottom {
+            p {
+              font-size: .75rem;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+@media (min-width: 1200px) and (max-width: 1280px) {
+  .row,
+  .row:has(.crypto__main) {
+    padding-inline: 5rem;
+  }
+}
+
+@media (min-width: 1281px) and (max-width: 1560px) {
+  .row,
+  .row:has(.crypto__main) {
+    padding-inline: 8rem;
+  }
+
+  .banner__content {
+    .title {
+      font-size: 2.75rem;
+      line-height: normal;
+    }
+
+    .desc {
+      font-size: 1.35rem;
+    }
+
+    .btn-action {
+      padding: .75rem 1.75rem;
+    }
+
+    .partner {
+      margin-top: 2rem;
+
+      .partner__list {
+        margin-top: 1.25rem;
+
+        a {
+          width: 4rem;
+        }
+      }
+    }
+  }
+
+  .banner__image img {
+    width: 30rem !important;
+  }
+
+  .crypto__main {
+    padding-top: .5rem;
+    padding-bottom: 1rem;
+
+    .menu-tab {
+      li {
+        h6 {
+          font-size: .85rem
+        }
+      }
+    }
+
+    .content-tab {
+      margin-top: 0.75rem;
+
+      .content-inner {
+        flex-wrap: nowrap;
+
+        .crypto-box {
+          padding: 0.9rem 0.5rem ;
+          margin-bottom: 1rem ;
+
+          .top {
+            img {
+              width: 1rem;
+            }
+
+            span {
+              font-size: 0.85rem;
+            }
+          }
+
+          h6 {
+            font-size:1.5rem;
+            white-space: normal;
+          }
+
+          .bottom {
+            p {
+              font-size: .85rem;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+@media (min-width: 1400px) and (max-width: 1560px) {
+  .banner__content {
+    .title {
+      font-size: 3rem;
+      line-height: normal;
+    }
+
+    .desc {
+      font-size: 1.4rem;
+    }
+
+    .btn-action {
+      padding: .75rem 1.75rem;
+    }
+
+    .partner {
+      margin-top: 2rem;
+
+      .partner__list {
+        margin-top: 1.25rem;
+
+        a {
+          width: 4rem;
+        }
+      }
+    }
+  }
+
+  .banner__image img {
+    width: 32.5rem !important;
+    margin-left: 5rem;
+  }
+}

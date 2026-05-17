@@ -1,0 +1,24 @@
+<div [class]="bgColor ? 'content-container tw-bg-[#f7f7f7]' : 'content-container'" [ngClass]="reversed ? 'reversed' : ''">
+  <div class="text-content tw-flex tw-flex-col">
+    <div class="top">
+      <h4 class="title">{{ title }}</h4>
+      <p class="fs-20 desc">{{ description }}</p>
+    </div>
+    <div class="center-text">
+      <div class="content">
+        <h6 class="subtitle">{{ subtitle1}}</h6>
+        <p class="subtext">{{ desc1}}</p>
+
+        <h6 class="subtitle">{{ subtitle2 }}</h6>
+        <p class="subtext">{{ desc2 }}</p>
+
+        <h6 class="subtitle">{{ subtitle3 }}</h6>
+        <p class="subtext">{{ desc3 }}</p>
+      </div>
+    </div>
+    <div class="bottom">
+      <button class="btn-action">{{ btnText }}</button>
+    </div>
+  </div>
+  <ng-content></ng-content>
+</div>

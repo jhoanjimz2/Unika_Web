@@ -1,0 +1,31 @@
+@media (min-width: 1024px) and (max-width: 1280px) {
+  .coin-list {
+    padding-top: 5rem;
+  }
+
+  .container {
+    padding-inline: 0;
+
+    .row {
+      padding-inline: 2rem;
+
+      .block-text {
+        .heading {
+          font-size: 2rem;
+        }
+      }
+
+      .menu-tab {
+        li {
+          h6 {
+            font-size: 0.75rem;
+          }
+        }
+      }
+
+      .content-tab {
+        margin-top: 1.5rem
+      }
+    }
+  }
+}

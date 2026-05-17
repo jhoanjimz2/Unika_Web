@@ -1,0 +1,126 @@
+.successful-tokenizations {
+  background: var(--surface);
+  padding-block: 4.625rem 6.125rem;
+  text-align: center;
+  
+  .block-text {
+    font-size: 3rem;
+    margin-inline: 20.625rem !important;
+    
+    h6 {
+      margin-bottom: 6px;
+    }
+    
+    p {
+      font-size: 1.25rem;
+    }
+  }
+  
+  .list-img {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    padding-inline: 6.8rem;
+    margin-top: 4.2rem;
+    
+    img {
+      border-radius: 50%;
+      box-shadow: 10px 10px 15px #00000017;
+      width: 8.2rem;
+    }
+  }
+}
+
+@media (min-width: 1024px) and (max-width: 1280px) {
+  .successful-tokenizations {
+    padding-block: 3rem 4rem;
+
+    .block-text {
+      font-size: 2rem;
+      margin-inline: 8rem !important;
+
+      h1 {
+        font-size: 2rem;
+      }
+
+      .desc {
+        font-size: 1rem;
+      }
+    }
+
+    .list-img {
+      margin-top: 2.5rem;
+      padding-inline: 4rem;
+
+      img {
+        width: 4.5rem;
+      }
+    }
+  }
+}
+
+@media (min-width: 1280px) and (max-width: 1400px) {
+  .successful-tokenizations {
+    padding-block: 4rem 5rem;
+
+    .block-text {
+      font-size: 2.5rem;
+      margin-inline: 8rem !important;
+
+      h1 {
+        font-size: 2.5rem;
+      }
+
+      .desc {
+        font-size: 1.25rem;
+      }
+    }
+
+    .list-img {
+      margin-top: 2.5rem;
+      padding-inline: 8rem;
+
+      img {
+        width: 5.5rem;
+      }
+    }
+  }
+}
+
+@media (min-width: 1400px) and (max-width: 1560px) {
+  .successful-tokenizations {
+    padding-block: 4rem 5rem;
+
+    .block-text {
+      font-size: 2.5rem;
+      margin-inline: 8rem !important;
+
+      h1 {
+        font-size: 2.5rem;
+      }
+
+      .desc {
+        font-size: 1.25rem;
+      }
+    }
+
+    .list-img {
+      margin-top: 2.5rem;
+      padding-inline: 8rem;
+
+      img {
+        width: 6.5rem;
+      }
+    }
+  }
+}
+
+@media (min-width: 1560px) and (max-width: 1820px) {
+  .list-img {
+    margin-top: 2.5rem;
+    
+    img {
+      width: 6.5rem !important;
+    }
+  }
+}

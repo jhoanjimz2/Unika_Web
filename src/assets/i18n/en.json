@@ -1,0 +1,29 @@
+{
+  "GENERAL": {
+    "VERIFICATION_CODE_TEXT": "Your activation code is",
+    "SESSION_EXPIRED": "Your session has expired",
+    "SERVER_ERROR": "Internal Server Error"
+  },
+  "SUCCESS": {
+    "SMS_SENT": "SMS code sent successfully!",
+    "LOGIN": "Login successful"
+  },
+  "ERRORS": {
+    "SMS_NOT_SENT": "Failed to send SMS code. Try again.",
+    "PHONE_NOT_REGISTERED": "Michael Jackson",
+    "PHONE_IN_USE": "Phone number in use"
+  },
+  "HEADER": {
+    "HOMEPAGE": "Homepage",
+    "TOKENIZE": "Tokenize",
+    "WALLET": "Wallet"
+  },
+  "LOGIN": {
+    "TITLE": "Login to Unika",
+    "DESC": "Welcome back! Log in now to start trading",
+    "PHONE": "Mobile Phone",
+    "PIN": "PIN",
+    "REMEMBER": "Remember Me",
+    "FORGOT": "Forgot Password?"
+  }
+}

@@ -1,0 +1,134 @@
+<footer class="footer style-2">
+  <section class="section-sale">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-7 tw-flex tw-items-center tw-gap-[1.25rem]">
+          <!-- footer wallet icon -->
+          <div class="svg-container">
+            <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 75 75">
+              <g id="Group_37437" data-name="Group 37437" transform="translate(-246 -4992)">
+                <g id="Ellipse_635" data-name="Ellipse 635" transform="translate(246 4992)" fill="none" stroke="#fff" stroke-width="2">
+                  <circle cx="37.5" cy="37.5" r="37.5" stroke="none"/>
+                  <circle cx="37.5" cy="37.5" r="36.5" fill="none"/>
+                </g>
+                <g id="Icon_ionic-ios-wallet" data-name="Icon ionic-ios-wallet" transform="translate(265.5 5010.5)">
+                  <path id="Path_5780" data-name="Path 5780" d="M28.406,11.25H7.594a4.222,4.222,0,0,0-4.219,4.219V27.281A4.222,4.222,0,0,0,7.594,31.5H28.406a4.222,4.222,0,0,0,4.219-4.219V15.469A4.222,4.222,0,0,0,28.406,11.25Z" fill="#fff"/>
+                  <path id="Path_5781" data-name="Path 5781" d="M24.11,4.57,7.594,7.8C6.328,8.079,4.5,9.352,4.5,10.9A4.43,4.43,0,0,1,7.945,9.563h20.18V8.121a4.037,4.037,0,0,0-.977-2.644h0A3.325,3.325,0,0,0,24.11,4.57Z" fill="#fff"/>
+                </g>
+              </g>
+            </svg>
+          </div>
+          <!--  -->
+          <div class="block-text">
+            <h4 class="heading">Apri un account e investi a partire da € 9,90€</h4>
+            <p class="desc">
+              Apri il tuo account ora e costruisci il tuo portafoglio differenziato con soli 150€
+            </p>
+          </div>
+        </div>
+        <div class="col-md-5">
+          <div class="button">
+            <a href="#">Get Started</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="container">
+    <div class="footer__main">
+      <div class="row">
+        <div class="col-xl-4 col-md-6">
+          <div class="info">
+            <a routerLink="/" class="logo">
+              <img src="assets/images/logo/unika-logo.png" alt="" data-retina="assets/images/logo/logo@2x.png" />
+            </a>
+            <h6>Protected Commercial Investments</h6>
+            <ul class="list">
+              <li>
+                <p>+39 366 2025 750</p>
+              </li>
+              <li>
+                <p>help&#64;unika.email</p>
+              </li>
+              <li>
+                <p>Indirizzo, metti qui che va su due righe</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-xl-4 col-md-6">
+          <div class="widget">
+            <div class="widget-link">
+              <h6 class="title">Per investitori</h6>
+              <ul>
+                <li><a routerLink="/spot">Chi siamo</a></li>
+                <li><a href="#">Perchè investire</a></li>
+                <li><a href="#">FAQ</a></li>
+                <li><a routerLink="/exchange">Progetti</a></li>
+                <li><a href="/contact-us">Contatti</a></li>
+              </ul>
+            </div>
+            <div class="widget-link s2">
+              <h6 class="title">Per start-ups</h6>
+              <ul>
+                <li><a routerLink="/buy-crypto-select">Chi siamo</a></li>
+                <li><a routerLink="/markets">Tokenizzazione</a></li>
+                <li><a href="#">FAQ</a></li>
+                <li><a href="#">Progetti universitari</a></li>
+                <li><a href="/contact-us">Contatti</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="col-xl-4 col-md-12">
+          <div class="footer-contact">
+            <h5>Newsletter</h5>
+            <p>Iscriviti alla nostra newsletter per ricevere novità su progetti e nuovi lanci</p>
+            <form (submit)="onSubmitNewsletter($event)">
+              <input
+                type="email"
+                placeholder="Inserisci la tua mail"
+                [(ngModel)]="email"
+                name="newsletterEmail"
+                required
+              />
+              <button type="submit" class="btn-action">Iscriviti</button>
+            </form>
+            <ul class="list-social">
+              <li>
+                <a href="/">
+                  <img src="assets/images/icon/instagram-icon.svg" alt="" />
+                </a>
+              </li>
+              <li>
+                <a href="/">
+                  <img src="assets/images/icon/facebook-icon.svg" alt="" />
+                </a>
+              </li>
+              <li>
+                <a href="/">
+                  <img src="assets/images/icon/linkedin-icon.svg" alt="" />
+                </a>
+              </li>
+              <li>
+                <a href="/">
+                  <img src="assets/images/icon/youtube-icon.svg" alt="" />
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="container-fluid">
+    <div class="footer__bottom">
+      <ul class="list-policy">
+        <li><a href="#">Unika Exchange</a></li>
+        <li><a href="#">All Rights Reserved 2025</a></li>
+        <li><a href="#">Terms and Conditions</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>

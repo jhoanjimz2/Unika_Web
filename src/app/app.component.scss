@@ -1,0 +1,14 @@
+.no-scroll {
+  overflow: hidden !important;
+}
+
+.spinner-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: transparent;
+  z-index: 999999999 !important;
+  pointer-events: all;
+}

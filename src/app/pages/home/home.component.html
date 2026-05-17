@@ -1,0 +1,20 @@
+<div class="body header-fixed">
+  <app-header></app-header>
+
+  <section class="homepage">
+    <app-home-banner></app-home-banner>
+    <app-market-update></app-market-update>
+    <app-get-started
+      [title]="'Inizia con solo 150€'"
+      [description]="'Con Unika il trading è alla portata di tutti. Puoi acquistare Quote partecipative di aziende selezionate a partire da 9,90€. Con soli 150€ avrai un portafoglio differenziato e ben organizzato.'"
+      [steps]="steps"
+      [displayButtons]="true"
+      [btnText]="'Inizia ora'"
+    ></app-get-started>
+    <app-tokenize-business-home></app-tokenize-business-home>
+    <app-download-webapp></app-download-webapp>
+    <app-reviews></app-reviews>
+  </section>
+
+  <app-footer></app-footer>
+</div>

@@ -1,0 +1,20 @@
+{
+  "GENERAL": {
+    "VERIFICATION_CODE_TEXT": "Il tuo codice di attivazione è",
+    "SESSION_EXPIRED": "La tua sessione è scaduta",
+    "SERVER_ERROR": "Internal Server Error"
+  },
+  "HEADER": {
+    "HOMEPAGE": "Acasa",
+    "TOKENIZE": "Tokenizzare",
+    "WALLET": "Portafoglio"
+  },
+  "LOGIN": {
+    "TITLE": "Iniciar sesión en Unika",
+    "DESC": "¡Bienvenido de nuevo! Inicia sesión ahora para comenzar a operar.",
+    "PHONE": "Teléfono Móvil",
+    "PIN": "PIN",
+    "REMEMBER": "Acuérdate de Mí",
+    "FORGOT": "¿Olvidaste el PIN?"
+  }
+}

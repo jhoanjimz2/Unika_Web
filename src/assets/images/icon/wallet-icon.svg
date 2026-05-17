@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75" height="75" viewBox="0 0 75 75">
+  <g id="Group_37437" data-name="Group 37437" transform="translate(-246 -4992)">
+    <g id="Ellipse_635" data-name="Ellipse 635" transform="translate(246 4992)" fill="none" stroke="#fff" stroke-width="2">
+      <circle cx="37.5" cy="37.5" r="37.5" stroke="none"/>
+      <circle cx="37.5" cy="37.5" r="36.5" fill="none"/>
+    </g>
+    <g id="Icon_ionic-ios-wallet" data-name="Icon ionic-ios-wallet" transform="translate(265.5 5010.5)">
+      <path id="Path_5780" data-name="Path 5780" d="M28.406,11.25H7.594a4.222,4.222,0,0,0-4.219,4.219V27.281A4.222,4.222,0,0,0,7.594,31.5H28.406a4.222,4.222,0,0,0,4.219-4.219V15.469A4.222,4.222,0,0,0,28.406,11.25Z" fill="#fff"/>
+      <path id="Path_5781" data-name="Path 5781" d="M24.11,4.57,7.594,7.8C6.328,8.079,4.5,9.352,4.5,10.9A4.43,4.43,0,0,1,7.945,9.563h20.18V8.121a4.037,4.037,0,0,0-.977-2.644h0A3.325,3.325,0,0,0,24.11,4.57Z" fill="#fff"/>
+    </g>
+  </g>
+</svg>

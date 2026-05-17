@@ -1,0 +1,10 @@
+<ngx-spinner
+  bdColor="rgba(0, 0, 0, 0.1)"
+  size="medium"
+  color="#B70000"
+  type="ball-clip-rotate-pulse"
+  [fullScreen]="true"
+>
+</ngx-spinner>
+<router-outlet *ngIf="!isMobile"></router-outlet>
+<app-phone-screen *ngIf="isMobile"></app-phone-screen>

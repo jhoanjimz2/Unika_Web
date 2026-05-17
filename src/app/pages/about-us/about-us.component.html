@@ -1,0 +1,70 @@
+<div class="body header-fixed">
+  <app-header></app-header>
+
+  <section class="about-us">
+    <app-banner
+      [title]="'Chi siamo'"
+      [subtitle]="'Storie di successo'"
+      [description]="'Siamo un team operativo, produttivo e dinamico, per questo per spiegare chi siamo preferiamo raccontare cosa facciamo.\m Unika è una piattaforma nata nel 2018 per negoziare Quote e Green Quote, funziona come un exchange ma non è una crypto exchange tradizionale poichè è dedicata alla negoziazione dei Token Quota, che rappresentano quote reali di attività  (caffetterie, progetti, asset, ecc.).\n I token sono registrati su una blockchain interna e regolamentati da smart contract Antereum.\n I token non sono criptovalute in senso stretto, ma Quote regolamentate da un contratto associativo partecipativo.\n Gli investitori acquistano Quote per finanziare attività reali e ogni mese ricevono una percentuale del fatturato dell’attività finanziata.\n Abbiamo una sezione dedicata alla gestione di Green Quote e carbon credit.\n Sosteniamo con piacere nuovi progetti ma siamo molto scrupolosi nelle verifiche di potenziale profitto perchè ci sono molte belle idee al mondo ma il nostro compito è tradformarle in aziende reali.\n Ambiente, etica, sicurezza e profitto, finalmente in una Unika piattaforma.'"
+      [btnText]="'Get started'"
+    >
+      <div class="right">
+        <img src="assets/images/layout/about-us-img.png" class="banner__img" alt="" />
+      </div>
+    </app-banner>
+
+    <div class="text-block">
+      <div class="row">
+        <app-text-block
+          [title]="'I nostri dipartimenti'"
+          [description]="'Siamo un\'azienda strutturata per aree operative in stretta sinergia tramite software interconnessi'"
+          [subtitle1]="'Catena di comando'"
+          [subtitle2]="'Alta etica'"
+          [subtitle3]="'Ambiente e animali'"
+          [desc1]="'La nostra catena di comando è breve e snella, ciò ci consente di attuare azioni mirate in tempi rapidi.'"
+          [desc2]="'Puntiamo al profitto per far si che una bell\'idea non resti chiusa in un cassetto ma abbiamo criteri selettivi rigidi.'"
+          [desc3]="'Supportiamo esclusivamente aziende che rispettano l\'ambiente, gli animali ed i diritti dei lavoratori.'"
+          [btnText]="'9 aree determinanti per il successo di un\'azienda'"
+          [bgColor]="true"
+        >
+          <div class="about-us-box-container">
+            <div class="box" *ngFor="let i of numbers; let idx = index;">
+              <img src="assets/images/avt/avatar1.png" class="tw-mb-[14px]" alt="" />
+              <h6 class="title">Nome cognome</h6>
+              <p>
+                Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor
+              </p>
+            </div>
+          </div>
+        </app-text-block>
+      </div>
+    </div>
+    <app-get-started
+      [displayButtons]="true"
+      [btnText]="'Contattaci'"
+      [secondBuuton]="true"
+      [showImages]="true"
+      [hideSteps]="true"
+    >
+      <div class="block-text center">
+        <h3 class="heading">Molto di più di un incubatore</h3>
+        <p class="fs-20 desc">
+          Il nostro interesse è che le aziende Quotate siano profittevoli per renderci orgogliosi delle nostre scelte di
+          fronte agli investitori. A tale scopo offriamo alle aziende sostenute un supporto globale, dalla struttura
+          dell'idea fino alla commercializzazione sui mercati.
+        </p>
+
+        <div class="box-container">
+          <div class="box" *ngFor="let value of ourValues">
+            <img [src]="value.img" alt="" />
+            <h6 class="title">{{ value.title }}</h6>
+            <p>{{ value.description }}</p>
+          </div>
+        </div>
+      </div>
+    </app-get-started>
+    <app-successful-tokenizations [title]="'We have helped +50 businesses'"></app-successful-tokenizations>
+  </section>
+
+  <app-footer></app-footer>
+</div>

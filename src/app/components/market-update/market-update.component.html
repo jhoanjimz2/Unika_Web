@@ -1,0 +1,95 @@
+<section class="coin-list">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-12">
+        <div class="block-text">
+          <h3 class="heading">Market Update</h3>
+        </div>
+
+        <div class="coin-list__main">
+          <div class="flat-tabs">
+            <ul class="menu-tab">
+              <li
+                [class.active]="isTypeSelected()"
+                (click)="selectType()">
+                <h6 class="fs-16">View All</h6>
+              </li>
+              <li
+                *ngFor="let type of tokenTypes; trackBy: trackByTypeId"
+                [class.active]="isTypeSelected(type.id)"
+                (click)="selectType(type.id)">
+                <h6 class="fs-16">{{ type.name }}</h6>
+              </li>
+            </ul>
+
+            <div class="content-tab">
+              <div class="content-inner">
+
+                <!-- Loader -->
+                <div *ngIf="isLoading" class="text-center py-4">
+                  <p>Caricamento progetti...</p>
+                </div>
+
+                <!-- Mensaje cuando no hay proyectos -->
+                <div *ngIf="filteredProjects.length === 0 && !isLoading" class="text-center py-4">
+                  <p>Nessun progetto disponibile per questo filtro</p>
+                </div>
+
+                <!-- Tabla de proyectos -->
+                <table class="table" *ngIf="filteredProjects.length > 0 && !isLoading">
+                  <thead>
+                    <tr>
+                      <th scope="col"></th>
+                      <th scope="col">#</th>
+                      <th scope="col">Name</th>
+                      <th scope="col">Last Price</th>
+                      <th scope="col">24h %</th>
+                      <th scope="col">Market Cap</th>
+                      <th scope="col">Last 7 Days</th>
+                      <th scope="col"></th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr *ngFor="let project of filteredProjects; let i = index; trackBy: trackByProjectId">
+                      <th scope="row">
+                        <span
+                          class="icon-star"
+                          [class.active]="isFavorite(project.id)"
+                          (click)="toggleFavorite(project.id)">
+                        </span>
+                      </th>
+                      <td>{{ i + 1 }}</td>
+                      <td>
+                        <a>
+                          <img
+                            [src]="getProjectLogo(project)"
+                            [alt]="project.name"
+                            class="token-icon"
+                            style="width: 32px; height: 32px; margin-right: 8px; border-radius: 50%;"
+                          />
+                          <span>{{ project.name }}</span>
+                          <span class="unit">{{ project.initial || project.name.substring(0, 3).toUpperCase() }}</span>
+                        </a>
+                      </td>
+                      <td class="boild">€{{ project.price | formattNumber:5  }}</td>
+                      <td [class]="isPriceChangePositive(project.percentageIncrease) ? 'up' : 'down'">
+                        {{ isPriceChangePositive(project.percentageIncrease) ? '+' : '' }}{{ project.percentageIncrease }}%
+                      </td>
+                      <td class="boild">€{{ getMarketCap(project) | formattNumber:5  }}</td>
+                      <td>
+                        <div [id]="'total-revenue-chart-' + i"></div>
+                      </td>
+                      <td>
+                        <a [href]="'https://unika.app'" class="btn">Trade</a>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

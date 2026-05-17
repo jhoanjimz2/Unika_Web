@@ -1,0 +1,26 @@
+.phone-screen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  width: 100%;
+  
+  .title {
+    font-size: 3rem;
+  }
+
+  .subtitle {
+    font-size: 2rem;
+    color: rgb(119, 119, 119);
+  }
+
+  p {
+    font-size: 1.25rem;
+    margin-top: 3rem;
+  }
+
+  .btn-action {
+    margin-top: 1rem;
+  }
+}

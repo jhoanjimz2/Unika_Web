@@ -1,0 +1,22 @@
+stages:
+  - deploy
+before_script:
+  - docker container prune -f || true # Limpiar contenedores no utilizados
+  - docker volume prune -f || true # Limpiar volúmenes no utilizados
+cache:
+  paths:
+    - node_modules/
+deploy_prod:
+  image: docker:dind
+  stage: deploy
+  script:
+    - export CONFIGURATION=production
+    - docker stop funden || true # Detener el contenedor existente (ignorar errores si no existe)
+    - docker rm funden || true # Eliminar el contenedor existente (ignorar errores si no existe)
+    - docker build --build-arg CONFIGURATION=$CONFIGURATION -t app/funden .
+    - docker run -d -p 3111:3111 --restart always --name funden app/funden || true
+  tags:
+    - prod
+  only:
+    - main
+    

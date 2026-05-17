@@ -1,0 +1,102 @@
+<!-- Banner Top -->
+<section class="banner">
+  <div class="container">
+    <div class="row">
+      <div class="col-xl-6 col-md-12">
+        <div class="banner__content">
+          <h2 class="title">Compra e vendi Token regolamentati con Unika</h2>
+          <p class="fs-20 desc">
+            Entra nell'ecosistema di Unika, sostieni aziende reali, ottieni profitti mensili e proteggi il capitale.
+          </p>
+          <a href="#" class="btn-action"><span>Apri il tuo account</span></a>
+          <div class="partner">
+            <h6 class="fs-20 desc">I nostri Partner</h6>
+            <div class="partner__list">
+              <div class="swiper swiper-partner">
+                <div class="swiper-wrapper">
+                  <div class="swiper-slide" *ngFor="let partner of partners">
+                    <a href="#"><img [src]="partner" alt="" /></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-xl-6 col-md-12">
+        <div class="banner__image">
+          <img src="assets/images/layout/home-banner-img.png" alt="" />
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- End Banner Top -->
+
+<section class="crypto" data-aos="fade-up" data-aos-duration="1000">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-12">
+        <div class="crypto__main">
+          <div class="flat-tabs">
+            <ul class="menu-tab">
+              <li
+                [class.active]="isTypeSelected()"
+                (click)="selectType()">
+                <h6 class="fs-16">View All</h6>
+              </li>
+              <li
+                *ngFor="let type of tokenTypes; trackBy: trackByTypeId"
+                [class.active]="isTypeSelected(type.id)"
+                (click)="selectType(type.id)">
+                <h6 class="fs-16">{{ type.name }}</h6>
+              </li>
+            </ul>
+            <div class="content-tab">
+              <div class="content-inner">
+
+                <!-- Mensaje cuando no hay proyectos -->
+                <div *ngIf="filteredProjects.length === 0 && !isLoading" class="text-center py-4">
+                  <p>Nessun progetto disponibile per questo filtro</p>
+                </div>
+
+                <!-- Loader -->
+                <div *ngIf="isLoading" class="text-center py-4">
+                  <p>Caricamento progetti...</p>
+                </div>
+
+                <!-- Lista de proyectos filtrados -->
+                <div
+                  class="crypto-box"
+                  *ngFor="let project of filteredProjects; trackBy: trackByProjectId">
+                  <div class="top">
+                    <a>
+                      <img
+                        [src]="getProjectLogo(project)"
+                        class="imagen-logo"
+                      />
+                      <span>{{ project.name }}</span>
+                    </a>
+                  </div>
+                  <h6 class="price">€ {{ project.price | formattNumber:5 }}</h6>
+                  <div class="bottom">
+                    <p [class]="isPriceChangePositive(getPriceChange(project)) ? 'color-success' : 'color-danger'">
+                      Ultime 24h
+                    </p>
+                    <p
+                      class="sale"
+                      [class.success]="isPriceChangePositive(getPriceChange(project))"
+                      [class.danger]="!isPriceChangePositive(getPriceChange(project))">
+                      {{ isPriceChangePositive(getPriceChange(project)) ? '+' : '' }}{{ getPriceChange(project) }}%
+                    </p>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

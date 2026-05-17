@@ -1,0 +1,135 @@
+.download__image {
+  img {
+    width: 100%;
+  }
+}
+
+@media (min-width: 1024px) and (max-width: 1280px) {
+  .download {
+    padding-top: 5rem;
+  }
+
+  .row {
+    flex-wrap: nowrap;
+    padding-inline: 2rem;
+    gap: 3rem;
+  }
+
+  .col-md-12 {
+    width: fit-content;
+    max-width: 52%;
+  }
+
+  .btn-action {
+    margin-top: 0 !important;
+    padding: .5rem 1.5rem;
+  }
+
+  .download__content{
+    .heading {
+      margin-top: 0 !important;
+      margin-bottom: .5rem;
+      font-size: 2rem;
+    }
+
+    .desc {
+      font-size: 1rem;
+    }
+
+    .list {
+      margin-top: 1.25rem;
+
+      li:last-of-type {
+        margin-bottom: 1.25rem;
+      }
+
+      .title {
+        font-size: 1.25rem;
+        margin-bottom: .25rem;
+
+        svg {
+          transform: scale(0.7);
+        }
+      }
+    }
+
+    .btn-action {
+      margin-top: 0 !important;
+      padding: .5rem 1.5rem;
+    }
+  }
+
+  .download__image {
+    width: 25rem;
+  }
+}
+
+@media (min-width: 1200px) and (max-width: 1280px) {
+  .download__image {
+    width: 30rem;
+  }
+}
+
+@media (min-width: 1280px) and (max-width: 1400px) {
+  .download {
+    padding-top: 6rem !important;
+    padding-left: 10rem;
+  }
+
+  .download__image {
+    width: 30rem;
+  }
+
+  .download__content{
+    .heading {
+      margin-top: 0 !important;
+      margin-bottom: .5rem;
+      font-size: 2.5rem;
+    }
+
+    .desc {
+      font-size: 1.25rem;
+    }
+
+    .list {
+      margin-top: 1.25rem;
+
+      li:last-of-type {
+        margin-bottom: 1.25rem;
+      }
+
+      .title {
+        font-size: 1.55rem;
+        margin-bottom: .25rem;
+
+        svg {
+          transform: scale(0.8);
+        }
+      }
+    }
+
+    .btn-action {
+      margin-top: 0 !important;
+      padding: .5rem 1.5rem;
+    }
+  }
+}
+
+@media (min-width: 1400px) and (max-width: 1560px) {
+  .download {
+    padding-left: 10rem;
+  }
+
+  .col-md-12 {
+    width: fit-content;
+    max-width: 45%;
+
+    &:first-of-type {
+      margin-right: 5rem;
+    }
+  }
+
+  .download__image {
+    width: 35rem;
+  }
+}

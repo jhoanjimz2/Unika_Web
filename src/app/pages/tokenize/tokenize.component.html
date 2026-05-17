@@ -1,0 +1,68 @@
+<div class="body header-fixed">
+  <app-header></app-header>
+
+  <section class="tokenize-page">
+    <app-tokenize-banner-main></app-tokenize-banner-main>
+    <app-successful-tokenizations
+      [title]="'Investitori, clienti e promotori'"
+      [description]="'In oltre 6 anni di attività abbiamo realizzato più di 110 progetti con una erogazione superiore ai 100 milioni di euro e oltre 140.000 investitori soddisfatti. Investi nei progetti in cui credi, prova i prodotti e parlane con gli amici. Il modello Unika è semplice ed efficace.'"
+    ></app-successful-tokenizations>
+    <div class="text-block">
+      <div class="row">
+        <app-text-block
+          [title]="'Quote vs Crowdfunding'"
+          [description]="'La ricerca di maggior profitto spesso porta a scegliere settori di investimento senza le adeguate informazioni.'"
+          [subtitle1]="'Equity, troppi rischi'"
+          [subtitle2]="'Lending, niente etica'"
+          [subtitle3]="'Esplora le opportunità'"
+          [desc1]="'Nell\'equity crowdfunding gli investitori ricevono quote aziendali che non conferiscono nessun controllo societario ed espongono l\'investitore non solo alla perdita del capitale ma anche a esborsi ed integrazioni successive.'"
+          [desc2]="'Nell\'ending crowdfunding prestiamo soldi a qualcuno che ce li rende con interessi, nulla di più. Bassi profitti e nessuna etica e poco coinvolgimento sociale.'"
+          [desc3]="'Nel reward crowdfunding gli investitori in realtà stanno acquistando un prodotto futuro che è stato realizzato con i propri investimenti. Se l\'azienda non riesce a produrre quanto promesso gli investitori perdono tutto.'"
+          [btnText]="'Esplora le opportunità'"
+        >
+          <div class="img-list">
+            <div class="col-left">
+              <img src="assets/images/layout/city-img-1.png" alt="">
+              <img src="assets/images/layout/active-investors.png" alt="">
+              <img src="assets/images/layout/city-img-2.png" alt="">
+            </div>
+            <div class="col-right">
+              <img src="assets/images/layout/city-img-3.png" alt="">
+              <img src="assets/images/layout/available-funds.png" alt="">
+            </div>
+          </div>
+        </app-text-block>
+      </div>
+    </div>
+    <div class="text-block second-block">
+      <div class="row">
+        <app-text-block
+          [title]="'La rivoluzione dei Token Quota'"
+          [description]="'Con i Token Quota si sostengono aziende reali che condividono una percentuale del proprio fatturato ogni mese. I profitti sono trasparenti e il capitale investito è sempre disponibile come credito reale garantito.'"
+          [subtitle1]="'Profitti alti e trasparenti'"
+          [subtitle2]="'Alta negoziabilità e trade'"
+          [subtitle3]="'Capitale protetto'"
+          [desc1]="'Le aziende Quotate su Unika condividono una percentuale del proprio fatturato con i propri sostenitori. I ricavi sono trasparenti e verificati mensilmente da Unika.'"
+          [desc2]="'La struttura finanziaria simile a quelle del mondo crypto assicura entusiasmanti negoziazioni per gli appassionati di trading. Puoi affidarti ad un trader Unika che guadagna solamente se guadagni tu.'"
+          [desc3]="'Se acquisti Quote direttamente nella fase di lancio il tuo capitale sarà sempre al sicuro. Se non sei soddisfatto della redditività mensile puoi spendere le tue Quote come un credito reale, oppure venderle ad altri utenti, o convertirle grazie al fondo rimborso sempre disponibile.'"
+          [btnText]="'Scopri come valutiamo le aziende quotate'"
+          [bgColor]="true"
+          [reversed]="true"
+        >
+          <div class="img-container">
+            <img src="assets/images/layout/tokenize-business.png" alt="">
+          </div>
+        </app-text-block>
+      </div>
+    </div>
+    <app-get-started
+      [title]="'4 step per selezionare i tuoi prossimi investimenti'"
+      [steps]="steps"
+      [btnText]="'Inizia ora'"
+      [showImages]="true"
+    ></app-get-started>
+    <app-reviews [bgColor]="true"></app-reviews>
+  </section>
+
+  <app-footer></app-footer>
+</div>
